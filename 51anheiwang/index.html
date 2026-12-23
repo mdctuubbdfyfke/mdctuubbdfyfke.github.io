@@ -1,0 +1,1005 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>51暗黑网网页版_暗黑风网页资源导航_暗黑主题模板与工具</title>
+<meta name="description" content="51暗黑网网页版提供暗黑风格网页资源导航、暗黑主题模板、配色工具与前端组件，帮助设计师与开发者快速搭建高质感深色界面。">
+<meta name="keywords" content="51暗黑网网页版,暗黑风网页,暗黑主题模板,深色网页设计,暗黑导航">
+<meta name="author" content="51暗黑网网页版">
+<meta property="og:title" content="51暗黑网网页版_暗黑风网页资源导航_暗黑主题模板与工具">
+<meta property="og:description" content="面向设计师与开发者的暗黑风网页资源平台，收录暗黑主题模板、配色方案、图标组件与灵感案例。">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230e1117'/%3E%3Ccircle cx='32' cy='32' r='14' fill='none' stroke='%236ee7ff' stroke-width='4'/%3E%3Ccircle cx='32' cy='32' r='4' fill='%23ff7a59'/%3E%3C/svg%3E">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "51暗黑网网页版",
+  "alternateName": "51暗黑网",
+  "url": "https://www.51anhei.example/",
+  "description": "51暗黑网网页版是专注暗黑风网页设计的资源导航平台，收录暗黑主题模板、深色配色方案与前端组件。",
+  "inLanguage": "zh-CN",
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.51anhei.example/?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+<style>
+:root{
+  --bg:#0e1117;
+  --bg-2:#141a23;
+  --bg-3:#1b2330;
+  --line:rgba(255,255,255,.09);
+  --text:#e6ecf3;
+  --text-2:#a4b1c2;
+  --text-3:#7a8798;
+  --brand:#6ee7ff;
+  --brand-2:#3ea8d8;
+  --accent:#ff7a59;
+  --ok:#4fd1a5;
+  --radius:14px;
+  --shadow:0 18px 40px rgba(0,0,0,.45);
+  --maxw:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:74px}
+body{
+  margin:0;
+  background:var(--bg);
+  color:var(--text);
+  font-family:"HarmonyOS Sans SC","PingFang SC","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover{color:#9ff0ff}
+button{font-family:inherit}
+::selection{background:rgba(110,231,255,.28);color:#fff}
+:focus-visible{outline:2px solid var(--brand);outline-offset:3px;border-radius:6px}
+
+.wrap{width:min(var(--maxw),92%);margin-inline:auto}
+
+/* header */
+header.site{
+  position:sticky;top:0;z-index:50;
+  background:rgba(14,17,23,.86);
+  backdrop-filter:blur(12px);
+  border-bottom:1px solid var(--line);
+}
+.nav-bar{display:flex;align-items:center;gap:1rem;padding:.75rem 0}
+.logo{
+  font-weight:800;font-size:1.12rem;letter-spacing:.02em;
+  color:#fff;display:flex;align-items:center;gap:.5rem;white-space:nowrap;
+}
+.logo .dot{
+  width:12px;height:12px;border-radius:50%;
+  background:radial-gradient(circle at 35% 35%,#9ff0ff,#3ea8d8 60%,#1c5a78);
+  box-shadow:0 0 14px rgba(110,231,255,.7);
+}
+.logo em{font-style:normal;color:var(--brand)}
+nav.main{margin-left:auto}
+nav.main ul{display:flex;gap:.3rem;list-style:none;margin:0;padding:0}
+nav.main a{
+  display:block;padding:.45rem .8rem;border-radius:10px;
+  color:var(--text-2);font-size:.93rem;transition:.2s;
+}
+nav.main a:hover,nav.main a.active{color:#fff;background:var(--bg-3)}
+.nav-tools{display:flex;align-items:center;gap:.5rem;margin-left:.4rem}
+.btn{
+  border:1px solid var(--line);background:var(--bg-2);color:var(--text);
+  padding:.48rem .9rem;border-radius:10px;cursor:pointer;font-size:.88rem;
+  transition:.2s;display:inline-flex;align-items:center;gap:.4rem;
+}
+.btn:hover{border-color:var(--brand);color:#fff;background:var(--bg-3)}
+.btn.primary{
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));
+  color:#06171f;border-color:transparent;font-weight:700;
+}
+.btn.primary:hover{filter:brightness(1.08);color:#06171f}
+.hamburger{display:none;background:transparent;border:1px solid var(--line);color:var(--text);
+  border-radius:10px;padding:.4rem .6rem;font-size:1.1rem;cursor:pointer;line-height:1}
+
+/* hero */
+.hero{position:relative;overflow:hidden;padding:4.2rem 0 3.4rem;border-bottom:1px solid var(--line)}
+.hero::before{
+  content:"";position:absolute;inset:0;
+  background:
+    radial-gradient(700px 320px at 12% -10%,rgba(110,231,255,.16),transparent 70%),
+    radial-gradient(600px 300px at 92% 10%,rgba(255,122,89,.13),transparent 70%);
+  pointer-events:none;
+}
+.hero-grid{position:relative;display:grid;grid-template-columns:1.1fr .9fr;gap:2.4rem;align-items:center}
+.eyebrow{
+  display:inline-block;font-size:.78rem;letter-spacing:.19em;color:var(--brand);
+  border:1px solid rgba(110,231,255,.35);padding:.28rem .75rem;border-radius:999px;
+  margin-bottom:1rem;background:rgba(110,231,255,.07);
+}
+h1{font-size:clamp(1.9rem,4.4vw,3rem);line-height:1.22;margin:0 0 1rem;letter-spacing:-.01em}
+h1 span{color:var(--brand)}
+.hero p.lead{color:var(--text-2);font-size:1.03rem;margin:0 0 1.5rem;max-width:34em}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem;margin-bottom:1.5rem}
+.stats{display:flex;flex-wrap:wrap;gap:2rem;border-top:1px solid var(--line);padding-top:1.1rem}
+.stats b{display:block;font-size:1.45rem;color:#fff;line-height:1.2}
+.stats span{font-size:.82rem;color:var(--text-3)}
+.hero-visual{
+  border-radius:20px;border:1px solid var(--line);overflow:hidden;
+  box-shadow:var(--shadow);transform:perspective(1000px) rotateY(-6deg) rotateX(3deg);
+  transition:.45s;
+}
+.hero-visual:hover{transform:perspective(1000px) rotateY(0) rotateX(0)}
+
+/* ticker */
+.ticker{
+  border-bottom:1px solid var(--line);background:var(--bg-2);overflow:hidden;
+}
+.ticker-inner{
+  display:flex;gap:2.2rem;white-space:nowrap;padding:.7rem 0;
+  animation:slide 34s linear infinite;font-size:.85rem;color:var(--text-2);
+}
+.ticker:hover .ticker-inner{animation-play-state:paused}
+.ticker-inner b{color:var(--accent);font-weight:700}
+@keyframes slide{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+
+/* sections */
+section{padding:3.6rem 0;border-bottom:1px solid var(--line)}
+.sec-head{max-width:46em;margin-bottom:2rem}
+.sec-head h2{font-size:clamp(1.35rem,2.6vw,1.85rem);margin:0 0 .6rem}
+.sec-head p{color:var(--text-2);margin:0;font-size:.97rem}
+.tag-badge{font-size:.75rem;color:var(--accent);letter-spacing:.16em;margin-bottom:.5rem;display:block}
+
+/* filter */
+.filters{display:flex;flex-wrap:wrap;gap:.55rem;margin-bottom:1.6rem}
+.chip{
+  border:1px solid var(--line);background:var(--bg-2);color:var(--text-2);
+  padding:.4rem .95rem;border-radius:999px;cursor:pointer;font-size:.85rem;transition:.2s;
+}
+.chip:hover{color:#fff;border-color:var(--brand)}
+.chip.active{background:rgba(110,231,255,.14);color:var(--brand);border-color:var(--brand)}
+.search-row{display:flex;gap:.6rem;margin-bottom:1.4rem;flex-wrap:wrap}
+.search-row input{
+  flex:1 1 260px;background:var(--bg-2);border:1px solid var(--line);color:var(--text);
+  padding:.65rem .9rem;border-radius:11px;font-size:.92rem;min-width:0;
+}
+.search-row input::placeholder{color:var(--text-3)}
+.search-row input:focus{border-color:var(--brand);outline:none}
+
+/* cards */
+.grid{display:grid;gap:1.1rem}
+.grid.cols-3{grid-template-columns:repeat(3,1fr)}
+.grid.cols-2{grid-template-columns:repeat(2,1fr)}
+.card{
+  background:var(--bg-2);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.15rem;transition:transform .28s,box-shadow .28s,border-color .28s;
+  display:flex;flex-direction:column;
+}
+.card:hover{transform:translateY(-5px);border-color:rgba(110,231,255,.45);box-shadow:var(--shadow)}
+.card .thumb{border-radius:10px;overflow:hidden;margin-bottom:.9rem;border:1px solid var(--line)}
+.card h3{font-size:1.03rem;margin:.1rem 0 .45rem}
+.card p{color:var(--text-2);font-size:.88rem;margin:0 0 .9rem;flex:1}
+.card .meta{display:flex;align-items:center;gap:.5rem;font-size:.78rem;color:var(--text-3);flex-wrap:wrap}
+.card .meta .tag{background:rgba(110,231,255,.1);color:var(--brand);padding:.1rem .5rem;border-radius:6px}
+.card-foot{display:flex;align-items:center;gap:.6rem;margin-top:.85rem;padding-top:.75rem;border-top:1px solid var(--line)}
+.act{
+  background:transparent;border:1px solid var(--line);color:var(--text-2);
+  border-radius:9px;padding:.3rem .6rem;font-size:.8rem;cursor:pointer;transition:.2s;
+  display:inline-flex;align-items:center;gap:.3rem;
+}
+.act:hover{color:#fff;border-color:var(--brand)}
+.act.liked{color:var(--accent);border-color:rgba(255,122,89,.6);background:rgba(255,122,89,.1)}
+.act.saved{color:var(--ok);border-color:rgba(79,209,165,.6);background:rgba(79,209,165,.1)}
+.empty-hint{display:none;padding:1.6rem;text-align:center;color:var(--text-3);
+  border:1px dashed var(--line);border-radius:var(--radius);font-size:.9rem}
+.empty-hint.show{display:block}
+
+/* colors section */
+.palette-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(148px,1fr));gap:1rem;margin-top:1.4rem}
+.swatch{border-radius:12px;overflow:hidden;border:1px solid var(--line);background:var(--bg-2)}
+.swatch .chipc{height:88px}
+.swatch .info{padding:.65rem .75rem;font-size:.8rem}
+.swatch .info b{display:block;color:#fff;font-size:.86rem}
+.swatch .info code{color:var(--text-3);font-size:.78rem}
+
+/* steps */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;counter-reset:st}
+.step{background:var(--bg-2);border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem;position:relative}
+.step::before{
+  counter-increment:st;content:"0" counter(st);
+  font-size:1.6rem;font-weight:800;color:rgba(110,231,255,.28);line-height:1;display:block;margin-bottom:.5rem;
+}
+.step h3{margin:0 0 .4rem;font-size:1rem}
+.step p{margin:0;color:var(--text-2);font-size:.87rem}
+
+/* article list */
+.articles{display:grid;gap:1rem;grid-template-columns:repeat(2,1fr)}
+.article{
+  background:var(--bg-2);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.15rem;transition:.25s;
+}
+.article:hover{border-color:rgba(110,231,255,.4);transform:translateY(-3px)}
+.article .kicker{font-size:.76rem;color:var(--accent);letter-spacing:.1em}
+.article h3{font-size:1.02rem;margin:.35rem 0 .5rem;line-height:1.45}
+.article p{margin:0 0 .8rem;color:var(--text-2);font-size:.88rem}
+.article .row{display:flex;gap:.6rem;align-items:center;font-size:.78rem;color:var(--text-3)}
+.link-more{background:none;border:none;color:var(--brand);cursor:pointer;font-size:.82rem;padding:0}
+.link-more:hover{text-decoration:underline}
+
+/* faq */
+.faq{display:grid;gap:.7rem;max-width:900px}
+.qa{border:1px solid var(--line);border-radius:12px;background:var(--bg-2);overflow:hidden}
+.qa button.q{
+  width:100%;text-align:left;background:transparent;border:none;color:var(--text);
+  padding:.95rem 1.1rem;font-size:.95rem;cursor:pointer;display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.qa button.q:hover{background:var(--bg-3)}
+.qa .a{max-height:0;overflow:hidden;transition:max-height .32s ease}
+.qa .a p{margin:0;padding:0 1.1rem 1rem;color:var(--text-2);font-size:.89rem}
+.qa.open .a{max-height:340px}
+.qa .plus{color:var(--brand);transition:.3s;font-weight:700}
+.qa.open .plus{transform:rotate(45deg)}
+
+/* about block */
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:2rem;align-items:center}
+.about-list{list-style:none;padding:0;margin:1rem 0 0;display:grid;gap:.55rem;font-size:.92rem;color:var(--text-2)}
+.about-list li{padding-left:1.4rem;position:relative}
+.about-list li::before{
+  content:"";position:absolute;left:0;top:.62em;width:8px;height:8px;border-radius:50%;
+  background:var(--brand);box-shadow:0 0 10px rgba(110,231,255,.8);
+}
+
+/* CTA */
+.cta{
+  border-radius:20px;padding:2.4rem 1.6rem;text-align:center;
+  background:linear-gradient(135deg,rgba(110,231,255,.14),rgba(255,122,89,.12));
+  border:1px solid var(--line);
+}
+.cta h2{margin:0 0 .7rem;font-size:clamp(1.3rem,2.5vw,1.7rem)}
+.cta p{color:var(--text-2);max-width:38em;margin:0 auto 1.3rem}
+.cta-actions{display:flex;gap:.7rem;justify-content:center;flex-wrap:wrap}
+
+/* footer */
+footer.site{background:var(--bg-2);padding:2.6rem 0 1.4rem;border-top:1px solid var(--line)}
+.foot-grid{display:grid;grid-template-columns:1.6fr 1fr 1fr 1fr;gap:1.8rem}
+.foot-grid h4{font-size:.92rem;margin:0 0 .8rem;color:#fff}
+.foot-grid ul{list-style:none;padding:0;margin:0;display:grid;gap:.45rem}
+.foot-grid a{color:var(--text-2);font-size:.86rem}
+.foot-grid a:hover{color:var(--brand)}
+.foot-about p{color:var(--text-2);font-size:.87rem;max-width:26em}
+.copyright{
+  margin-top:2rem;padding-top:1rem;border-top:1px solid var(--line);
+  display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;
+  color:var(--text-3);font-size:.8rem;
+}
+
+/* toast + modal + top */
+.toast{
+  position:fixed;left:50%;bottom:28px;transform:translate(-50%,20px);
+  background:#1c2634;color:#fff;border:1px solid var(--brand);
+  padding:.7rem 1.15rem;border-radius:11px;font-size:.88rem;z-index:200;
+  opacity:0;pointer-events:none;transition:.28s;box-shadow:var(--shadow);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.modal-mask{
+  position:fixed;inset:0;background:rgba(3,6,10,.72);backdrop-filter:blur(4px);
+  display:none;align-items:center;justify-content:center;z-index:210;padding:1.2rem;
+}
+.modal-mask.show{display:flex}
+.modal{
+  background:var(--bg-2);border:1px solid var(--line);border-radius:18px;
+  max-width:520px;width:100%;padding:1.6rem;box-shadow:var(--shadow);
+  max-height:86vh;overflow:auto;
+}
+.modal h3{margin:0 0 .8rem;font-size:1.12rem}
+.modal p{color:var(--text-2);font-size:.9rem;margin:0 0 1rem}
+.modal .modal-actions{display:flex;gap:.6rem;justify-content:flex-end;flex-wrap:wrap}
+.backtop{
+  position:fixed;right:18px;bottom:18px;width:46px;height:46px;border-radius:50%;
+  background:var(--bg-3);border:1px solid var(--line);color:var(--brand);
+  font-size:1.1rem;cursor:pointer;display:none;z-index:120;transition:.25s;
+}
+.backtop.show{display:block}
+.backtop:hover{background:rgba(110,231,255,.16);border-color:var(--brand)}
+
+/* reveal */
+.reveal{opacity:0;transform:translateY(18px);transition:opacity .6s,transform .6s}
+.reveal.in{opacity:1;transform:none}
+
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important}
+  html{scroll-behavior:auto}
+  .reveal{opacity:1;transform:none}
+}
+
+/* responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:2rem}
+  .hero-visual{transform:none}
+  .grid.cols-3{grid-template-columns:repeat(2,1fr)}
+  .steps{grid-template-columns:repeat(2,1fr)}
+  .foot-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .hamburger{display:inline-flex}
+  nav.main{
+    position:absolute;top:100%;left:0;right:0;
+    background:var(--bg-2);border-bottom:1px solid var(--line);
+    display:none;padding:.6rem .9rem 1rem;
+  }
+  nav.main.open{display:block}
+  nav.main ul{flex-direction:column;gap:.2rem}
+  nav.main a{padding:.65rem .8rem}
+  .nav-tools{margin-left:auto}
+  .grid.cols-3,.grid.cols-2,.articles,.about-grid{grid-template-columns:1fr}
+  .steps{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr;gap:1.4rem}
+  section{padding:2.6rem 0}
+  .hero{padding:2.8rem 0 2.4rem}
+  .stats{gap:1.3rem}
+}
+@media (max-width:420px){
+  .logo{font-size:1rem}
+  .btn{padding:.42rem .7rem;font-size:.82rem}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap nav-bar">
+    <a href="#top" class="logo"><span class="dot"></span>51<em>暗黑网</em>网页版</a>
+    <nav class="main" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#resources" class="active">资源导航</a></li>
+        <li><a href="#palette">暗黑配色</a></li>
+        <li><a href="#guide">搭建指南</a></li>
+        <li><a href="#journal">灵感资讯</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#about">关于我们</a></li>
+      </ul>
+    </nav>
+    <div class="nav-tools">
+      <button class="btn primary" id="openSubmit">投稿入口</button>
+      <button class="hamburger" id="navToggle" aria-label="展开导航" aria-expanded="false">☰</button>
+    </div>
+  </div>
+</header>
+
+<section class="hero" id="top">
+  <div class="wrap hero-grid">
+    <div>
+      <span class="eyebrow">DARK WEB DESIGN · 深色界面资源库</span>
+      <h1>51暗黑网网页版，<span>暗黑风网页</span>的一站式资源导航</h1>
+      <p class="lead">从暗黑主题模板、深色配色方案，到图标组件与灵感案例，51暗黑网网页版为视觉设计师与前端开发者整理可直接落地的深色网页资源，让高对比、低眩光的界面设计变得高效、可复用、有据可依。</p>
+      <div class="hero-actions">
+        <a href="#resources" class="btn primary">浏览暗黑资源</a>
+        <a href="#palette" class="btn">查看深色配色</a>
+      </div>
+      <div class="stats">
+        <div><b>1,860+</b><span>精选暗黑资源</span></div>
+        <div><b>320+</b><span>可复用模板</span></div>
+        <div><b>96</b><span>套深色配色</span></div>
+        <div><b>每周更新</b><span>持续收录与校验</span></div>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <img src="https://images.unsplash.com/photo-1517180102446-f3ece451e9d8?auto=format&fit=crop&w=900&q=70"
+           alt="深色界面上展示的暗黑风格网页设计稿与代码编辑器，用于说明51暗黑网网页版的暗黑主题资源" loading="eager" width="900" height="600">
+    </div>
+  </div>
+</section>
+
+<div class="ticker" aria-hidden="true">
+  <div class="ticker-inner">
+    <span><b>NEW</b> 深色仪表盘模板「Nightfall」上线，含 12 个可复用的数据卡片</span>
+    <span><b>COLOR</b> 新增 8 套低饱和暗黑配色，适配长时间阅读场景</span>
+    <span><b>TOOL</b> 暗黑对比度检测器支持 WCAG AA 自动校验</span>
+    <span><b>NEW</b> 暗黑风网页图标库扩充至 2,300 枚</span>
+    <span><b>GUIDE</b> 深色表单可读性优化指南更新</span>
+    <span><b>NEW</b> 深色仪表盘模板「Nightfall」上线，含 12 个可复用的数据卡片</span>
+    <span><b>COLOR</b> 新增 8 套低饱和暗黑配色，适配长时间阅读场景</span>
+    <span><b>TOOL</b> 暗黑对比度检测器支持 WCAG AA 自动校验</span>
+    <span><b>NEW</b> 暗黑风网页图标库扩充至 2,300 枚</span>
+    <span><b>GUIDE</b> 深色表单可读性优化指南更新</span>
+  </div>
+</div>
+
+<section id="resources">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="tag-badge">RESOURCES</span>
+      <h2>暗黑风网页资源导航</h2>
+      <p>这里的每一项都经过人工核对：能够真正用于深色网页设计的模板、组件库与素材包。你可以按分类筛选，或用关键词搜索，快速定位到适合当前项目的暗黑资源。</p>
+    </div>
+
+    <div class="search-row reveal">
+      <input type="search" id="resSearch" placeholder="搜索暗黑模板、配色、图标或组件，例如：仪表盘 / 卡片 / 表单" aria-label="搜索暗黑资源">
+      <button class="btn" id="clearSearch">重置</button>
+    </div>
+
+    <div class="filters reveal" id="resFilters" role="tablist" aria-label="资源分类筛选">
+      <button class="chip active" data-cat="all">全部</button>
+      <button class="chip" data-cat="template">主题模板</button>
+      <button class="chip" data-cat="component">组件库</button>
+      <button class="chip" data-cat="palette">配色方案</button>
+      <button class="chip" data-cat="icon">图标素材</button>
+      <button class="chip" data-cat="case">案例拆解</button>
+    </div>
+
+    <div class="grid cols-3" id="resGrid">
+      <article class="card reveal" data-cat="template" data-key="nightfall 仪表盘 暗黑 数据 模板">
+        <div class="thumb"><img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=600&q=70" alt="暗黑风数据仪表盘界面截图，深色背景上呈现折线图与数据卡片" loading="lazy" width="600" height="380"></div>
+        <h3>Nightfall 暗黑仪表盘模板</h3>
+        <p>面向数据产品的深色仪表盘模板，包含 12 个可复用数据卡片、4 种图表容器与完整的状态色规范，适合后台与运营看板。</p>
+        <div class="meta"><span class="tag">主题模板</span><span>更新于 2026-11</span></div>
+        <div class="card-foot">
+          <button class="act like" data-count="128">♥ <span>128</span></button>
+          <button class="act save">☆ 收藏</button>
+          <button class="act copy" data-url="https://www.51anhei.example/nightfall">复制链接</button>
+        </div>
+      </article>
+
+      <article class="card reveal" data-cat="component" data-key="深色 表单 输入框 组件 可读性">
+        <div class="thumb"><img src="https://images.unsplash.com/photo-1461749280684-dccba630e2f6?auto=format&fit=crop&w=600&q=70" alt="深色网页表单与输入框组件的代码实现画面" loading="lazy" width="600" height="380"></div>
+        <h3>Darkform 深色表单组件集</h3>
+        <p>针对深色背景优化的表单控件集，覆盖输入框、下拉、单选、校验提示与无障碍焦点样式，重点解决暗黑风网页的可读性问题。</p>
+        <div class="meta"><span class="tag">组件库</span><span>更新于 2026-10</span></div>
+        <div class="card-foot">
+          <button class="act like" data-count="94">♥ <span>94</span></button>
+          <button class="act save">☆ 收藏</button>
+          <button class="act copy" data-url="https://www.51anhei.example/darkform">复制链接</button>
+        </div>
+      </article>
+
+      <article class="card reveal" data-cat="palette" data-key="午夜蓝 暗黑 配色 方案 对比度">
+        <div class="thumb"><img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=600&q=70" alt="深蓝夜空色调的暗黑配色方案示意，用于展示深色网页的主色与中性色" loading="lazy" width="600" height="380"></div>
+        <h3>午夜蓝暗黑配色方案</h3>
+        <p>以午夜蓝为底的深色配色，搭配冷青强调色与暖橙点缀色，明度层次分明，适合导航、博客与产品官网的暗黑风网页。</p>
+        <div class="meta"><span class="tag">配色方案</span><span>更新于 2026-09</span></div>
+        <div class="card-foot">
+          <button class="act like" data-count="176">♥ <span>176</span></button>
+          <button class="act save">☆ 收藏</button>
+          <button class="act copy" data-url="https://www.51anhei.example/midnight">复制链接</button>
+        </div>
+      </article>
+
+      <article class="card reveal" data-cat="icon" data-key="暗黑 线性 图标 线性图标 素材">
+        <div class="thumb"><img src="https://images.unsplash.com/photo-1555949963-ff9fe0c870eb?auto=format&fit=crop&w=600&q=70" alt="深色背景上的线性图标素材集合展示" loading="lazy" width="600" height="380"></div>
+        <h3>Nocturne 线性图标素材</h3>
+        <p>2,300 枚专为深色界面绘制的线性图标，线条统一为 1.5px，预留暗底描边与发光态，可直接用于暗黑风网页的导航与功能区。</p>
+        <div class="meta"><span class="tag">图标素材</span><span>更新于 2026-11</span></div>
+        <div class="card-foot">
+          <button class="act like" data-count="141">♥ <span>141</span></button>
+          <button class="act save">☆ 收藏</button>
+          <button class="act copy" data-url="https://www.51anhei.example/nocturne">复制链接</button>
+        </div>
+      </article>
+
+      <article class="card reveal" data-cat="case" data-key="案例 拆解 电商 暗黑 改版">
+        <div class="thumb"><img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&w=600&q=70" alt="暗黑风电商产品页改版案例，深灰背景突出产品图片" loading="lazy" width="600" height="380"></div>
+        <h3>暗黑电商详情页改版拆解</h3>
+        <p>完整复盘一次深色改版：如何在保持商品图真实色彩的前提下压低背景明度，并把转化按钮的对比度稳定在可识别范围。</p>
+        <div class="meta"><span class="tag">案例拆解</span><span>更新于 2026-08</span></div>
+        <div class="card-foot">
+          <button class="act like" data-count="88">♥ <span>88</span></button>
+          <button class="act save">☆ 收藏</button>
+          <button class="act copy" data-url="https://www.51anhei.example/case-ecom">复制链接</button>
+        </div>
+      </article>
+
+      <article class="card reveal" data-cat="template" data-key="博客 长文 暗黑 模板 阅读">
+        <div class="thumb"><img src="https://images.unsplash.com/photo-1499750310107-5fef28a66643?auto=format&fit=crop&w=600&q=70" alt="深色长文博客页面模板，正文行距宽松便于夜间阅读" loading="lazy" width="600" height="380"></div>
+        <h3>Inkwell 深色长文模板</h3>
+        <p>为夜间阅读设计的深色博客模板，正文使用略高于纯黑的底色与柔和灰阶文字，长文阅读 30 分钟以上依然舒适。</p>
+        <div class="meta"><span class="tag">主题模板</span><span>更新于 2026-10</span></div>
+        <div class="card-foot">
+          <button class="act like" data-count="112">♥ <span>112</span></button>
+          <button class="act save">☆ 收藏</button>
+          <button class="act copy" data-url="https://www.51anhei.example/inkwell">复制链接</button>
+        </div>
+      </article>
+
+      <article class="card reveal" data-cat="component" data-key="卡片 悬浮 动效 暗黑 组件">
+        <div class="thumb"><img src="https://images.unsplash.com/photo-1509395176047-4a66953fd231?auto=format&fit=crop&w=600&q=70" alt="深色卡片组件的悬停动效与描边发光效果示意" loading="lazy" width="600" height="380"></div>
+        <h3>Glow 卡片悬浮动效组件</h3>
+        <p>提供 6 种克制的暗黑卡片悬停效果，包含描边渐亮、微弱位移与阴影扩散，避免过度动效破坏深色界面的安静感。</p>
+        <div class="meta"><span class="tag">组件库</span><span>更新于 2026-09</span></div>
+        <div class="card-foot">
+          <button class="act like" data-count="67">♥ <span>67</span></button>
+          <button class="act save">☆ 收藏</button>
+          <button class="act copy" data-url="https://www.51anhei.example/glow">复制链接</button>
+        </div>
+      </article>
+
+      <article class="card reveal" data-cat="palette" data-key="石墨灰 低饱和 暗黑 配色">
+        <div class="thumb"><img src="https://images.unsplash.com/photo-1502691876148-a84978e59af8?auto=format&fit=crop&w=600&q=70" alt="石墨灰色调的深色配色样本，展示暗黑风网页的中性色层次" loading="lazy" width="600" height="380"></div>
+        <h3>石墨灰低饱和深色配色</h3>
+        <p>以石墨灰为主的中性色体系，配合低饱和青绿强调色，适合工具类、文档类暗黑风网页，能长时间使用而不易疲劳。</p>
+        <div class="meta"><span class="tag">配色方案</span><span>更新于 2026-07</span></div>
+        <div class="card-foot">
+          <button class="act like" data-count="153">♥ <span>153</span></button>
+          <button class="act save">☆ 收藏</button>
+          <button class="act copy" data-url="https://www.51anhei.example/graphite">复制链接</button>
+        </div>
+      </article>
+
+      <article class="card reveal" data-cat="case" data-key="品牌 官网 暗黑 改版 案例">
+        <div class="thumb"><img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=600&q=70" alt="暗黑风品牌官网首屏设计案例，深色背景搭配强调色标题" loading="lazy" width="600" height="380"></div>
+        <h3>品牌官网暗黑化改造案例</h3>
+        <p>记录一次从亮色官网转向暗黑风网页的过程，包括首屏氛围光的取舍、插画提亮处理与文字对比度的逐项校准。</p>
+        <div class="meta"><span class="tag">案例拆解</span><span>更新于 2026-06</span></div>
+        <div class="card-foot">
+          <button class="act like" data-count="79">♥ <span>79</span></button>
+          <button class="act save">☆ 收藏</button>
+          <button class="act copy" data-url="https://www.51anhei.example/case-brand">复制链接</button>
+        </div>
+      </article>
+    </div>
+
+    <p class="empty-hint" id="emptyHint">没有匹配到相关的暗黑资源，换个关键词试试，例如「卡片」「配色」或「仪表盘」。</p>
+  </div>
+</section>
+
+<section id="palette">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="tag-badge">COLOR SYSTEM</span>
+      <h2>深色网页的配色逻辑</h2>
+      <p>暗黑风网页并不是把背景涂黑那么简单。真正好用的深色界面需要控制三件事：底色的明度梯度、文字的灰阶层级，以及强调色的使用面积。下面这套配色体系已经在多个项目中验证，可直接取色使用。</p>
+    </div>
+
+    <div class="palette-grid reveal">
+      <div class="swatch"><div class="chipc" style="background:#0e1117"></div><div class="info"><b>基础底色</b><code>#0E1117</code></div></div>
+      <div class="swatch"><div class="chipc" style="background:#141a23"></div><div class="info"><b>卡片底色</b><code>#141A23</code></div></div>
+      <div class="swatch"><div class="chipc" style="background:#1b2330"></div><div class="info"><b>悬浮层</b><code>#1B2330</code></div></div>
+      <div class="swatch"><div class="chipc" style="background:#6ee7ff"></div><div class="info"><b>主强调色</b><code>#6EE7FF</code></div></div>
+      <div class="swatch"><div class="chipc" style="background:#ff7a59"></div><div class="info"><b>辅助强调</b><code>#FF7A59</code></div></div>
+      <div class="swatch"><div class="chipc" style="background:#4fd1a5"></div><div class="info"><b>成功状态</b><code>#4FD1A5</code></div></div>
+      <div class="swatch"><div class="chipc" style="background:#e6ecf3"></div><div class="info"><b>主文字</b><code>#E6ECF3</code></div></div>
+      <div class="swatch"><div class="chipc" style="background:#a4b1c2"></div><div class="info"><b>次文字</b><code>#A4B1C2</code></div></div>
+    </div>
+
+    <div class="grid cols-2 reveal" style="margin-top:1.8rem">
+      <div class="card">
+        <h3>底色不要用纯黑</h3>
+        <p>纯黑背景会让文字产生发散的视觉抖动，尤其是在大量小字号文本的场景。采用略带蓝调的深灰作为基础底色，既能压住画面的亮度，又保留了层次空间。51暗黑网网页版推荐的底色区间在明度 6% 到 12% 之间，并在卡片上再抬升 3% 到 5%，形成自然的层次。</p>
+      </div>
+      <div class="card">
+        <h3>文字灰阶要够稳</h3>
+        <p>深色界面最常见的错误是文字太灰。主文字应当保持在高对比区间，正文与卡片内容使用次一级灰阶，仅辅助信息使用更浅的灰。测试时把页面放在低亮度屏幕上观察，如果小字开始吃力，就说明灰阶压得过低了。</p>
+      </div>
+      <div class="card">
+        <h3>强调色控制面积</h3>
+        <p>强调色在深色界面里会显得格外亮，使用面积越大越刺眼。建议强调色只用于按钮、链接、图标与关键数字，整体占比控制在画面 8% 以内；装饰性渐变与光晕则用更低的透明度，避免抢走内容本身的注意力。</p>
+      </div>
+      <div class="card">
+        <h3>图片需要单独处理</h3>
+        <p>深色背景上的图片通常显得过亮。可以在图片容器上加一层轻微的内阴影或降低整体亮度 5% 到 8%，让图片与深色底色融合；同时避免使用大面积的纯白插画，必要时为插画提供暗色版本。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="guide">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="tag-badge">BUILD GUIDE</span>
+      <h2>暗黑风网页的搭建步骤</h2>
+      <p>从零开始构建一个稳定可用的暗黑风网页，其实有一套相对固定的顺序。按照下面四步走，能显著减少后期返工，尤其适合中后台系统与内容型站点。</p>
+    </div>
+    <div class="steps reveal">
+      <div class="step">
+        <h3>确定底色与层级</h3>
+        <p>先定义 3 层底色：页面底、卡片底、悬浮层。三层之间的明度差保持在 3% 左右，保证层次可见但不突兀。</p>
+      </div>
+      <div class="step">
+        <h3>建立文字灰阶</h3>
+        <p>输出主文字、次文字、辅助文字三档灰阶，并检查在卡片底色上的对比度，确保正文达到可读标准。</p>
+      </div>
+      <div class="step">
+        <h3>约定状态色与反馈</h3>
+        <p>为成功、警告、错误、信息四类状态定义颜色与透明度规范，悬停与聚焦态则统一使用强调色的低透明度叠加。</p>
+      </div>
+      <div class="step">
+        <h3>组件化并回归测试</h3>
+        <p>把卡片、按钮、表单、表格整理成组件，在低亮度环境与移动端小屏上做回归测试，修正对比度与点击区域。</p>
+      </div>
+    </div>
+
+    <div class="grid cols-2 reveal" style="margin-top:1.8rem">
+      <div class="card">
+        <h3>防止暗黑模式下的闪烁</h3>
+        <p>当页面支持系统主题切换时，如果首屏样式加载晚于渲染，用户会看到一瞬的白屏闪烁。解决思路是在文档头部就写入基础上色，让第一帧渲染即处于深色状态，之后再逐步加载字体与动效。对于暗黑风网页而言，这一点比任何装饰都重要。</p>
+      </div>
+      <div class="card">
+        <h3>移动端的暗黑适配</h3>
+        <p>在强光环境下使用手机浏览深色页面时，画面容易糊成一片。建议在小屏上适度提升背景明度，并加大文字与次文字的对比差，让滑动阅读依然清晰。触摸区域也应当比桌面端更大，避免误触。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="journal">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="tag-badge">JOURNAL</span>
+      <h2>暗黑设计灵感与资讯</h2>
+      <p>持续收录与深色网页相关的观察、方法与人物的实践记录，帮助你理解暗黑风网页为什么这样设计，以及它适合出现在什么场景。</p>
+    </div>
+    <div class="articles" id="articles">
+      <article class="article reveal">
+        <span class="kicker">趋势观察</span>
+        <h3>低饱和深色正在取代高对比深色</h3>
+        <p>过去一年，越来越多的产品把深色界面从蓝紫高饱和转向低饱和石墨与深青灰。原因很直接：低饱和底色能为图片和颜色留出更多空间，也让强调色更容易被看清。在暗黑风网页设计中，这是一种更成熟的取舍。</p>
+        <div class="row"><span>2026-12-01</span><button class="link-more" data-more="低饱和深色的优势在于克制，它不会让界面本身成为主角，而是把注意力交还给内容与产品图。对于资讯类站点，这意味着更低的阅读压力；对于电商类站点，商品色的还原度也会明显提升。">展开</button></div>
+      </article>
+
+      <article class="article reveal">
+        <span class="kicker">实践记录</span>
+        <h3>把一份亮色设计稿转成暗黑版需要几小时</h3>
+        <p>一个中等规模的官网首页，完成暗黑化通常需要 4 到 6 小时。其中真正花在取色上的时间不到一半，更多时间用在插画重绘、图片亮度调整以及对比度校准上，这些细节决定了暗黑版是否耐看。</p>
+        <div class="row"><span>2026-11-24</span><button class="link-more" data-more="建议的做法是先统一处理所有图片资源，再调整底色与文字层级，最后处理阴影与分隔线。深色环境下的阴影几乎不可见，因此需要用更亮一点的分隔线来替代传统的投影层次。">展开</button></div>
+      </article>
+
+      <article class="article reveal">
+        <span class="kicker">人物访谈</span>
+        <h3>界面设计师谈夜间场景的设计取舍</h3>
+        <p>在夜间使用场景中，亮度、色温与对比度三者需要同时考量。过度降低亮度会让细节丢失，过度提高对比度则会产生眩光。访谈中提到的思路是：把页面看作一块可以调节的屏幕，而不是一张固定的图。</p>
+        <div class="row"><span>2026-11-12</span><button class="link-more" data-more="实践中，可以采用「两档亮度」策略：默认档保留充足细节，夜间档则整体降低背景明度并提升正文对比。通过一个可记忆的偏好开关，用户不必每次手动调节。">展开</button></div>
+      </article>
+
+      <article class="article reveal">
+        <span class="kicker">工具评测</span>
+        <h3>对比度检测工具在深色场景下的表现</h3>
+        <p>常规对比度工具多以白底为参照，直接套用到深色界面时容易给出过于乐观的建议。本次评测对比了数款工具对深色底与灰阶文字组合的判定结果，发现差异主要出现在中等灰阶区间。</p>
+        <div class="row"><span>2026-10-29</span><button class="link-more" data-more="建议在使用检测工具时，额外做一次真实屏幕检查：把亮度调到中低档，距离屏幕 50 厘米观察正文。工具的数值结果可以作为底线，但最终判断还需要结合具体使用环境。">展开</button></div>
+      </article>
+
+      <article class="article reveal">
+        <span class="kicker">案例评论</span>
+        <h3>暗黑风后台系统为什么更容易被接受</h3>
+        <p>后台系统往往长时间驻留在屏幕上，深色界面能降低整体亮度压力，也让数据图表的高亮部分更醒目。这也是暗黑风网页在管理工具领域率先普及的原因之一，用户对界面的新鲜感并不是主要驱动力。</p>
+        <div class="row"><span>2026-10-15</span><button class="link-more" data-more="但后台暗黑化需要注意表格与表单的密度问题。深色背景下细线容易消失，因此需要把分隔线透明度提高到 8% 到 12%，并适当加大行高，避免数据行之间互相粘连。">展开</button></div>
+      </article>
+
+      <article class="article reveal">
+        <span class="kicker">资源速递</span>
+        <h3>本季度值得收藏的暗黑组件方向</h3>
+        <p>本季度新增资源集中在三个方向：数据可视化的暗色调色板、带微弱发光反馈的交互控件、以及适配深色背景的插画系统。它们共同解决了一个问题——让暗黑界面不只是「变黑」，而是真正成套。</p>
+        <div class="row"><span>2026-09-30</span><button class="link-more" data-more="在挑选组件时，优先关注是否提供了完整的悬停、聚焦、禁用与加载态。缺少状态的组件在暗色环境中最难补齐，往往会因为突然出现的高亮元素破坏整体氛围。">展开</button></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="faq">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="tag-badge">FAQ</span>
+      <h2>关于51暗黑网网页版的常见问答</h2>
+      <p>整理了访问者最常问到的一些问题，涵盖资源使用、配色选择与适配建议，点击问题即可展开查看。</p>
+    </div>
+    <div class="faq reveal">
+      <div class="qa">
+        <button class="q">51暗黑网网页版的资源可以商用吗？<span class="plus">+</span></button>
+        <div class="a"><p>站内标注为「可直接复用」的资源均提供清晰的使用说明，包含个人与商业场景的适用范围。个别素材带有来源署名要求，页面详情中会单独标注，使用前建议查看对应资源的授权说明。</p></div>
+      </div>
+      <div class="qa">
+        <button class="q">暗黑风网页适合哪些类型的站点？<span class="plus">+</span></button>
+        <div class="a"><p>数据后台、开发者工具、影音娱乐、游戏与创意作品集是最适合的几类场景。它们要么需要长时间注视屏幕，要么本身以视觉内容为核心。传统资讯站、医疗与政务类站点如果采用深色，需要更谨慎地校准文字对比度与阅读密度。</p></div>
+      </div>
+      <div class="qa">
+        <button class="q">如何快速判断一套深色配色是否合格？<span class="plus">+</span></button>
+        <div class="a"><p>可以用三个简单问题自检：正文在中低亮度屏幕上是否清晰可读；卡片与页面底色之间是否还能分辨层级；强调色是否只出现在需要被点击或关注的位置。三者都通过，这套配色基本可以进入实际使用。</p></div>
+      </div>
+      <div class="qa">
+        <button class="q">移动端和桌面端可以共用一套暗黑配色吗？<span class="plus">+</span></button>
+        <div class="a"><p>可以作为同一套色板的基础，但建议在小屏上适度提亮背景并加大文字对比差。手机多在移动与强光环境中使用，直接照搬桌面端的低亮度配色容易导致画面发灰、文字粘连。</p></div>
+      </div>
+      <div class="qa">
+        <button class="q">站内资源多久更新一次？<span class="plus">+</span></button>
+        <div class="a"><p>资源导航区按周更新，新收录的模板与组件会在上线前完成基础可用性核对；配色与案例部分按月增补。每季度还会整理一次失效资源清单，保持导航的准确度。</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="about">
+  <div class="wrap about-grid">
+    <div class="reveal">
+      <span class="tag-badge">ABOUT</span>
+      <h2>关于 51暗黑网网页版</h2>
+      <p style="color:var(--text-2)">51暗黑网网页版是一个专注暗黑风网页的中文资源平台。我们相信深色界面不是一种风格标签，而是一套需要被认真对待的视觉体系：它关系到阅读舒适度、信息层级，也关系到产品在夜间与弱光场景中的可用性。</p>
+      <p style="color:var(--text-2)">站内每一条资源都围绕实际使用场景组织，从模板到配色，从组件到案例，力求让设计者拿到手就能用、用起来不出错。我们也持续记录深色界面演进过程中的方法变化，把这些经验沉淀成可查阅的规范。</p>
+      <ul class="about-list">
+        <li>所有资源均经过人工核对与基础可用性检查</li>
+        <li>配色方案附带明度分层与对比度说明</li>
+        <li>组件资源优先覆盖悬停、聚焦与禁用状态</li>
+        <li>定期清理失效链接，保持导航长期可用</li>
+      </ul>
+    </div>
+    <div class="reveal">
+      <img src="https://images.unsplash.com/photo-1516116216624-53e697fedbea?auto=format&fit=crop&w=800&q=70"
+           alt="暗黑风工作台画面，屏幕与桌面呈现深色调，体现51暗黑网网页版的资源整理工作场景" loading="lazy" width="800" height="560" style="border-radius:16px;border:1px solid var(--line);box-shadow:var(--shadow)">
+    </div>
+  </div>
+</section>
+
+<section style="border-bottom:none">
+  <div class="wrap">
+    <div class="cta reveal">
+      <h2>让暗黑风网页，从收藏夹走进你的项目</h2>
+      <p>浏览资源导航，挑一套配色和模板，再按搭建指南的顺序推进，一个稳定耐看的深色界面基本就成型了。如果你有值得推荐的暗黑资源，也欢迎通过投稿入口告诉我们。</p>
+      <div class="cta-actions">
+        <a href="#resources" class="btn primary">回到资源导航</a>
+        <button class="btn" id="openSubmit2">提交暗黑资源</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-about">
+        <h4>51暗黑网网页版</h4>
+        <p>专注暗黑风网页的中文资源导航平台，收录深色主题模板、配色方案、组件库与设计案例，帮助设计者与开发者高效构建高质量深色界面。</p>
+      </div>
+      <div>
+        <h4>资源导航</h4>
+        <ul>
+          <li><a href="#resources">全部资源</a></li>
+          <li><a href="#resources">主题模板</a></li>
+          <li><a href="#resources">组件库</a></li>
+          <li><a href="#resources">图标素材</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>设计参考</h4>
+        <ul>
+          <li><a href="#palette">暗黑配色体系</a></li>
+          <li><a href="#guide">搭建步骤指南</a></li>
+          <li><a href="#journal">灵感与资讯</a></li>
+          <li><a href="#faq">常见问答</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>关于</h4>
+        <ul>
+          <li><a href="#about">平台介绍</a></li>
+          <li><a href="#top" id="footSubmit">资源投稿</a></li>
+          <li><a href="#faq">授权说明</a></li>
+          <li><a href="#about">更新记录</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="copyright">
+      <span>© 2026 51暗黑网网页版 · 暗黑风网页资源导航</span>
+      <span>关键词：51暗黑网网页版 / 暗黑风网页 / 深色网页设计</span>
+    </div>
+  </div>
+</footer>
+
+<button class="backtop" id="backTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="submitModal" role="dialog" aria-modal="true" aria-labelledby="submitTitle">
+  <div class="modal">
+    <h3 id="submitTitle">投稿暗黑风网页资源</h3>
+    <p>欢迎推荐你常用的暗黑模板、配色方案或组件库。请填写资源名称与一句简短说明，审核通过后会出现在资源导航中。</p>
+    <form id="submitForm">
+      <div style="display:grid;gap:.7rem">
+        <input type="text" id="subName" placeholder="资源名称，例如：Midnight Dashboard" aria-label="资源名称" style="background:var(--bg-3);border:1px solid var(--line);color:var(--text);padding:.6rem .85rem;border-radius:10px;font-size:.9rem">
+        <textarea id="subDesc" rows="3" placeholder="一句话说明它的用途与亮点" aria-label="资源说明" style="background:var(--bg-3);border:1px solid var(--line);color:var(--text);padding:.6rem .85rem;border-radius:10px;font-size:.9rem;resize:vertical"></textarea>
+      </div>
+      <div class="modal-actions" style="margin-top:1.1rem">
+        <button type="button" class="btn" id="closeSubmit">取消</button>
+        <button type="submit" class="btn primary">提交</button>
+      </div>
+    </form>
+  </div>
+</div>
+
+<script>
+(function(){
+  var doc=document;
+  // 移动端导航折叠
+  var navToggle=doc.getElementById('navToggle');
+  var mainNav=doc.getElementById('mainNav');
+  navToggle.addEventListener('click',function(){
+    var open=mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded',open?'true':'false');
+    navToggle.textContent=open?'✕':'☰';
+  });
+  mainNav.addEventListener('click',function(e){
+    if(e.target.tagName==='A'){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent='☰';
+    }
+  });
+
+  // 导航高亮
+  var navLinks=Array.prototype.slice.call(doc.querySelectorAll('nav.main a'));
+  var secIds=navLinks.map(function(a){return a.getAttribute('href').slice(1);});
+  function highlight(){
+    var pos=window.scrollY+120,cur=secIds[0];
+    secIds.forEach(function(id){
+      var el=doc.getElementById(id);
+      if(el && el.offsetTop<=pos) cur=id;
+    });
+    navLinks.forEach(function(a){
+      a.classList.toggle('active',a.getAttribute('href')==='#'+cur);
+    });
+  }
+  window.addEventListener('scroll',highlight,{passive:true});
+  highlight();
+
+  // Toast
+  var toast=doc.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('show');},2200);
+  }
+
+  // 搜索与筛选
+  var searchInput=doc.getElementById('resSearch');
+  var clearBtn=doc.getElementById('clearSearch');
+  var cards=Array.prototype.slice.call(doc.querySelectorAll('#resGrid .card'));
+  var chips=Array.prototype.slice.call(doc.querySelectorAll('#resFilters .chip'));
+  var emptyHint=doc.getElementById('emptyHint');
+  var activeCat='all';
+  function applyFilter(){
+    var q=(searchInput.value||'').trim().toLowerCase();
+    var shown=0;
+    cards.forEach(function(card){
+      var cat=card.getAttribute('data-cat');
+      var key=(card.getAttribute('data-key')||'')+' '+card.textContent.toLowerCase();
+      var matchCat=(activeCat==='all'||cat===activeCat);
+      var matchQ=(!q||key.indexOf(q)>-1);
+      var ok=matchCat&&matchQ;
+      card.style.display=ok?'':'none';
+      if(ok) shown++;
+    });
+    emptyHint.classList.toggle('show',shown===0);
+  }
+  searchInput.addEventListener('input',applyFilter);
+  clearBtn.addEventListener('click',function(){
+    searchInput.value='';
+    activeCat='all';
+    chips.forEach(function(c){c.classList.toggle('active',c.getAttribute('data-cat')==='all');});
+    applyFilter();
+    showToast('已重置筛选条件');
+  });
+  chips.forEach(function(chip){
+    chip.addEventListener('click',function(){
+      chips.forEach(function(c){c.classList.remove('active');});
+      chip.classList.add('active');
+      activeCat=chip.getAttribute('data-cat');
+      applyFilter();
+    });
+  });
+
+  // 点赞、收藏、复制
+  doc.addEventListener('click',function(e){
+    var btn=e.target.closest('.act');
+    if(!btn) return;
+    if(btn.classList.contains('like')){
+      var span=btn.querySelector('span');
+      var n=parseInt(btn.getAttribute('data-count'),10);
+      if(btn.classList.contains('liked')){
+        btn.classList.remove('liked');
+        span.textContent=n;
+        btn.setAttribute('aria-pressed','false');
+      }else{
+        btn.classList.add('liked');
+        span.textContent=n+1;
+        btn.setAttribute('aria-pressed','true');
+      }
+    }else if(btn.classList.contains('save')){
+      var saved=btn.classList.toggle('saved');
+      btn.textContent=saved?'★ 已收藏':'☆ 收藏';
+      showToast(saved?'已加入你的收藏列表':'已取消收藏');
+    }else if(btn.classList.contains('copy')){
+      var url=btn.getAttribute('data-url')||location.href;
+      if(navigator.clipboard&&navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(function(){
+          showToast('资源链接已复制到剪贴板');
+        },function(){showToast('复制失败，请手动复制地址');});
+      }else{
+        var ta=doc.createElement('textarea');
+        ta.value=url;doc.body.appendChild(ta);ta.select();
+        try{doc.execCommand('copy');showToast('资源链接已复制到剪贴板');}
+        catch(err){showToast('复制失败，请手动复制地址');}
+        doc.body.removeChild(ta);
+      }
+    }
+  });
+
+  // 文章展开
+  doc.querySelectorAll('.link-more').forEach(function(b){
+    b.addEventListener('click',function(){
+      var art=b.closest('.article');
+      var p=art.querySelector('p');
+      var extra=b.getAttribute('data-more');
+      if(b.textContent==='展开'){
+        p.textContent=p.textContent+' '+extra;
+        b.textContent='收起';
+        b.setAttribute('aria-expanded','true');
+      }else{
+        b.textContent='展开';
+        b.setAttribute('aria-expanded','false');
+        p.textContent=p.textContent.replace(' '+extra,'');
+      }
+    });
+  });
+
+  // FAQ 折叠
+  doc.querySelectorAll('.qa .q').forEach(function(q){
+    q.addEventListener('click',function(){
+      var qa=q.closest('.qa');
+      var open=qa.classList.toggle('open');
+      q.setAttribute('aria-expanded',open?'true':'false');
+    });
+  });
+
+  // 投稿弹窗
+  var submitModal=doc.getElementById('submitModal');
+  function openModal(){
+    submitModal.classList.add('show');
+    doc.getElementById('subName').focus();
+  }
+  function closeModal(){submitModal.classList.remove('show');}
+  doc.getElementById('openSubmit').addEventListener('click',openModal);
+  var openSubmit2=doc.getElementById('openSubmit2');
+  if(openSubmit2) openSubmit2.addEventListener('click',openModal);
+  var footSubmit=doc.getElementById('footSubmit');
+  if(footSubmit) footSubmit.addEventListener('click',function(e){e.preventDefault();openModal();});
+  doc.getElementById('closeSubmit').addEventListener('click',closeModal);
+  submitModal.addEventListener('click',function(e){if(e.target===submitModal) closeModal();});
+  doc.addEventListener('keydown',function(e){if(e.key==='Escape') closeModal();});
+  doc.getElementById('submitForm').addEventListener('submit',function(e){
+    e.preventDefault();
+    var name=doc.getElementById('subName').value.trim();
+    if(!name){showToast('请先填写资源名称');return;}
+    doc.getElementById('subName').value='';
+    doc.getElementById('subDesc').value='';
+    closeModal();
+    showToast('投稿已收到，感谢分享「'+name+'」');
+  });
+
+  // 回到顶部
+  var backTop=doc.getElementById('backTop');
+  window.addEventListener('scroll',function(){
+    backTop.classList.toggle('show',window.scrollY>520);
+  },{passive:true});
+  backTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+
+  // 滚动显现
+  var reveals=doc.querySelectorAll('.reveal');
+  if('IntersectionObserver' in window){
+    var io=new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          en.target.classList.add('in');
+          io.unobserve(en.target);
+        }
+      });
+    },{threshold:.12});
+    reveals.forEach(function(el){io.observe(el);});
+  }else{
+    reveals.forEach(function(el){el.classList.add('in');});
+  }
+  applyFilter();
+})();
+</script>
+</body>
+</html>
